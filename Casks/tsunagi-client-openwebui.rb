@@ -1,6 +1,6 @@
 cask "tsunagi-client-openwebui" do
-  version "1.0.14"
-  sha256 "d472e53e7b509b5ce97d7799f281eefd3178f55a191002da40f730298468a4a4"
+  version "1.0.15"
+  sha256 "7598a1e200bf3289301c54c443317848dd86770fd0a174e05d0c751eb319b0db"
 
   url "https://github.com/house-of-vanity/tsunagi/releases/download/v#{version}/tsunagi-client-openwebui-macos-aarch64-#{version}.tar.gz"
   name "Tsunagi Open WebUI"
