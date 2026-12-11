@@ -1,6 +1,6 @@
 class Tsunagi < Formula
-  VERSION = "1.0.22"
-  SHA256 = "69398ddb3b5738bad1c83c2f184d2cf8d702ee442f253f3a7eaea5b812599635"
+  VERSION = "1.0.23"
+  SHA256 = "fe7bb6ccfb4a45beaff53178dc3511e0c6a40607429d8529a1e2f5d9159dd7d5"
 
   desc "Peer-to-peer mesh network with no server (command line agent)"
   homepage "https://github.com/house-of-vanity/tsunagi"
