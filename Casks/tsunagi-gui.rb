@@ -1,6 +1,6 @@
 cask "tsunagi-gui" do
-  version "1.0.20"
-  sha256 "50592e166b9eae41a5fb1788bf76c58c31afb283c52ca1a9fa326c71f919de0c"
+  version "1.0.21"
+  sha256 "59fdae2fd8e91986369e82d840343bd598c6a99c457ba531a90ab69347b9325c"
 
   url "https://github.com/house-of-vanity/tsunagi/releases/download/v#{version}/tsunagi-macos-aarch64-#{version}.tar.gz"
   name "Tsunagi"
