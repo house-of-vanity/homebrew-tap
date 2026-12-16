@@ -1,6 +1,6 @@
 class Furumi < Formula
-  VERSION = "0.6.1"
-  SHA256 = "d40011c313bf321bf4d229a8d465ad648bb2bbe1694f042133ab4e02f4707c8c"
+  VERSION = "0.7.0"
+  SHA256 = "94bddfe850a529e2953b45983a5430c67f331024dbeb3eea526b56a23ef3b202"
 
   desc "Federated P2P player for personal music libraries"
   homepage "https://github.com/house-of-vanity/furumi_tui"
